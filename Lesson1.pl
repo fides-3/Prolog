@@ -1,0 +1,12 @@
+male(john).
+male(peter).
+female(joan).
+sonof(john,peter).
+sonof(john,joan).
+age(john,21).
+name(joy).
+name(dan).
+name(sheba).
+likes(dan,joy).
+likes(dan,sheba).
+party.
