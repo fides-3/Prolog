@@ -1,0 +1,2 @@
+male(john).
+female(kate).
